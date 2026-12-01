@@ -1010,7 +1010,7 @@
 
 <!-- BOOT SCREEN -->
 <div class="boot-screen" id="bootScreen">
-  <div class="boot-line" id="bl0">EDWIN-FIT BIOS v2.6 — PAŹDZIERNIK EDITION</div>
+  <div class="boot-line" id="bl0">EDWIN-FIT BIOS v2.6 — GRUDZIEŃ EDITION</div>
   <div class="boot-line" id="bl1">Sprawdzanie pamięci... 640 KB OK</div>
   <div class="boot-line" id="bl2">Wykrywanie grafiku nocnych zmian... znaleziono</div>
   <div class="boot-line" id="bl3">Ładowanie GRAFIK.EXE...</div>
@@ -1108,7 +1108,7 @@
     <!-- CONTENT -->
     <div class="main">
       <div class="tab-bar">
-        <button class="tab-btn"><span data-i18n="month_title">Listopad 2026</span></button>
+        <button class="tab-btn"><span data-i18n="month_title">Grudzień 2026</span></button>
         <button class="view-toggle-btn" id="viewToggleBtn" type="button"><span id="viewToggleLabel" data-i18n="view_grid_btn">Kalendarz</span></button>
       </div>
 
@@ -1394,38 +1394,39 @@
 
 <script>
   const scheduleData = [
-    { day: 1 , status: 'shift', time: '09:00–19:00' },
-    { day: 2 , status: 'shift', time: '15:00–23:00' },
+    { day: 1 , status: 'shift', time: '07:00–15:00' },
+    { day: 2 , status: 'off' },
     { day: 3 , status: 'off' },
-    { day: 4 , status: 'off' },
-    { day: 5 , status: 'shift', time: '15:00–23:00' },
-    { day: 6 , status: 'shift', time: '12:00–20:00' },
-    { day: 7 , status: 'shift', time: '09:00–19:00' },
-    { day: 8 , status: 'off' },
-    { day: 9 , status: 'night', time: '22:00–08:00' },
-    { day: 10, status: 'night', time: '22:00–08:00' },
-    { day: 11, status: 'off' },
+    { day: 4 , status: 'shift', time: '07:00–15:00' },
+    { day: 5 , status: 'shift', time: '09:00–19:00' },
+    { day: 6 , status: 'off' },
+    { day: 7 , status: 'off' },
+    { day: 8 , status: 'shift', time: '15:00–23:00' },
+    { day: 9 , status: 'shift', time: '15:00–23:00' },
+    { day: 10, status: 'shift', time: '15:00–23:00' },
+    { day: 11, status: 'shift', time: '15:00–23:00' },
     { day: 12, status: 'off' },
     { day: 13, status: 'off' },
-    { day: 14, status: 'night', time: '22:00–09:00' },
-    { day: 15, status: 'night', time: '22:00–08:00' },
-    { day: 16, status: 'night', time: '22:00–08:00' },
+    { day: 14, status: 'shift', time: '07:00–15:00' },
+    { day: 15, status: 'shift', time: '07:00–15:00' },
+    { day: 16, status: 'off' },
     { day: 17, status: 'off' },
     { day: 18, status: 'off' },
-    { day: 19, status: 'off' },
-    { day: 20, status: 'night', time: '22:00–09:00' },
-    { day: 21, status: 'night', time: '22:00–09:00' },
+    { day: 19, status: 'shift', time: '09:00–19:00' },
+    { day: 20, status: 'shift', time: '09:00–19:00' },
+    { day: 21, status: 'shift', time: '07:00–15:00' },
     { day: 22, status: 'off' },
-    { day: 23, status: 'off' },
+    { day: 23, status: 'shift', time: '15:00–23:00' },
     { day: 24, status: 'shift', time: '15:00–23:00' },
-    { day: 25, status: 'off' },
-    { day: 26, status: 'shift', time: '07:00–15:00' },
+    { day: 25, status: 'shift', time: '10:00–22:00' },
+    { day: 26, status: 'off' },
     { day: 27, status: 'off' },
     { day: 28, status: 'off' },
-    { day: 29, status: 'shift', time: '09:00–19:00' },
-    { day: 30, status: 'shift', time: '07:00–15:00' },
+    { day: 29, status: 'shift', time: '15:00–23:00' },
+    { day: 30, status: 'shift', time: '15:00–23:00' },
+    { day: 31, status: 'off' },
   ];
-  const YEAR = 2026, MONTH = 10; // November
+  const YEAR = 2026, MONTH = 11; // December
 
   // Each post: { date: 'YYYY-MM-DD', text: '...', media: [{ type: 'image'|'video', src: 'blog/...' }] }.
   // Newest is shown first regardless of array order. Post text is shown as written — it isn't
@@ -1453,7 +1454,7 @@
     pl: {
       window_title: 'Grafik Edwina',
       browser_tab_title: 'Kącik Edwina',
-      month_title: 'Listopad 2026',
+      month_title: 'Grudzień 2026',
       th_date: 'Data', th_status: 'Status',
       day_mon: 'Poniedziałek', day_tue: 'Wtorek', day_wed: 'Środa',
       day_thu: 'Czwartek', day_fri: 'Piątek', day_sat: 'Sobota', day_sun: 'Niedziela',
@@ -1489,9 +1490,9 @@
       dlg_kosz_text: 'Kosz jest pusty. Tak jak twoja osobowość.',
       btn_ok: 'OK',
       minimized_toast: 'Zminimalizowano. Kliknij pasek zadań, aby przywrócić.',
-      monthGenitive: 'listopada',
+      monthGenitive: 'grudnia',
       boot_lines: [
-        'EDWIN-FIT BIOS v2.6 — PAŹDZIERNIK EDITION',
+        'EDWIN-FIT BIOS v2.6 — GRUDZIEŃ EDITION',
         'Sprawdzanie pamięci... 640 KB OK',
         'Wykrywanie grafiku nocnych zmian... znaleziono',
         'Ładowanie GRAFIK.EXE...',
@@ -1500,7 +1501,7 @@
     en: {
       window_title: 'Edwin’s Schedule',
       browser_tab_title: 'Edwin’s corner',
-      month_title: 'November 2026',
+      month_title: 'December 2026',
       th_date: 'Date', th_status: 'Status',
       day_mon: 'Monday', day_tue: 'Tuesday', day_wed: 'Wednesday',
       day_thu: 'Thursday', day_fri: 'Friday', day_sat: 'Saturday', day_sun: 'Sunday',
@@ -1536,9 +1537,9 @@
       dlg_kosz_text: 'The Recycle Bin is empty. Just like your personality.',
       btn_ok: 'OK',
       minimized_toast: 'Minimized. Click the taskbar to restore.',
-      monthGenitive: 'November',
+      monthGenitive: 'December',
       boot_lines: [
-        'EDWIN-FIT BIOS v2.6 — OCTOBER EDITION',
+        'EDWIN-FIT BIOS v2.6 — DECEMBER EDITION',
         'Checking memory... 640 KB OK',
         'Detecting night shift schedule... found',
         'Loading SCHEDULE.EXE...',
